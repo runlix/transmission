@@ -1,13 +1,13 @@
 {
   "image": "ghcr.io/runlix/transmission",
-  "version": "4.1.4",
-  "sha": "71e239f80c46242efb9ed7d32ff91d31d5a7f28b",
-  "short_sha": "71e239f",
-  "published_at": "2026-11-25T20:04:41Z",
+  "version": "4.1.5",
+  "sha": "cf992427a071896c87024898bbc25f783fe3ded6",
+  "short_sha": "cf99242",
+  "published_at": "2026-12-09T02:10:52Z",
   "manifests": [
     {
       "tag": "4.1.1-debug",
-      "digest": "sha256:1fe96b8e99e79e9ea62ddaba4244d5c61b4ae8e78befc70b52e8644885fcbc7f",
+      "digest": "sha256:eb65d86601424c091066f5cf1b13e8bbdae37d398b9a32249e0874a586f3e491",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -15,7 +15,7 @@
     },
     {
       "tag": "4.1.1-stable",
-      "digest": "sha256:ac0e5312e10c80e32351ae01cd706f63292fd39c0713c64c61e80d80377de4ba",
+      "digest": "sha256:868045f9655e57acdddef995ac1b31c0aed5344dc185a3ad005792c297af4201",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
